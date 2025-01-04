@@ -13,7 +13,7 @@
 
 If we can define languages, we can delete them or change their _CultureInfo_, which updates all associated content locales in a single operation.
 
-### 🚧 Where is there always at least one language in the CMS?
+### 🚧 Why is there always at least one language in the CMS?
 
 ❓
 
