@@ -29,7 +29,7 @@ If we can define languages, we can delete them or change their _CultureInfo_, wh
 
 | Status | Method | URL                            | Description                      |
 | ------ | ------ | ------------------------------ | -------------------------------- |
-| 🚧     | DELETE | /api/languages/{id}            | Deletes a language.              |
+| 0%     | DELETE | /api/languages/{id}            | Deletes a language.              |
 | 75%     | GET    | /api/languages                 | Searches languages.              |
 | 75%     | GET    | /api/languages/default         | Reads the default language.      |
 | 75%     | GET    | /api/languages/locale:{locale} | Reads a language by locale code. |
