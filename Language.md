@@ -1,22 +1,40 @@
-Définit dans quelles langues les contenus peuvent être traduits.
+ℹ️ Defines languages in which content can be translated (a content translated is called a "content locale").
 
-## ⚙️ Propriétés
+## ⚙️ Properties
 
-| Name | Type | Cardinality | Description |
-| --- | --- | --- | --- |
-| IsDefault | Boolean | 1..1 | 🗝️ (true) 🚧 |
-| Locale | Locale | 1..1 | 🗝️ 🚧 [CultureInfo](https://learn.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo?view=net-9.0) |
+| Name      | Type    | Cardinality | Description                                                                                                     |
+| --------- | ------- | ----------- | --------------------------------------------------------------------------------------------------------------- |
+| IsDefault | Boolean | 1..1        | 🗝️ (true) 🚧                                                                                                    |
+| Locale    | Locale  | 1..1        | 🗝️ 🚧 [CultureInfo](https://learn.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo?view=net-9.0) |
 
 ## ❔ Questions
 
-### ✅ Pourquoi définir des langues, plutôt que de spécifier une _CultureInfo_ quand on enregistre une traduction de contenu ?
+### ✅ Why define languages, instead of specifying a _CultureInfo_ when a content locale is saved?
 
-Si on peut définir des langues, on peut donc supprimer des langues ou changer la _CultureInfo_ d'une langue, ce qui permet de mettre à jour toutes les traductions de contenus en une seule opération.
+If we can define languages, we can delete them or change their _CultureInfo_, which updates all associated content locales in a single operation.
 
-### 🚧 Pourquoi y a-t-il toujours au moins une langue dans le CMS ?
+### 🚧 Where is there always at least one language in the CMS?
+
+❓
+
+### 🚧 Which purposes does the default language serves?
 
 ❓
 
-### 🚧 À quoi sert le concept de langue par défaut ?
+### 🚧 What happens to content locales when their associated language is deleted?
 
 ❓
+
+## 🌐 Endpoints
+
+| Status | Method | URL                            | Description                      |
+| ------ | ------ | ------------------------------ | -------------------------------- |
+| 🚧     | DELETE | /api/languages/{id}            | Deletes a language.              |
+| 🚧     | GET    | /api/languages                 | Searches languages.              |
+| 🚧     | GET    | /api/languages/default         | Reads the default language.      |
+| 🚧     | GET    | /api/languages/locale:{locale} | Reads a language by locale code. |
+| 🚧     | GET    | /api/languages/{id}            | Reads a language by ID.          |
+| 🚧     | PATCH  | /api/languages/{id}            | Updates a language.              |
+| 🚧     | PATCH  | /api/languages/{id}/default    | Sets the default language.       |
+| 🚧     | POST   | /api/languages                 | Creates a new language.          |
+| 🚧     | PUT    | /api/languages/{id}            | Creates or replaces a language.  |
