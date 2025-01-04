@@ -1,4 +1,4 @@
-ℹ️ Defines languages in which content can be translated (a content translated is called a "content locale").
+ℹ️ Defines languages in which content can be translated (a content translation is called a "content locale").
 
 ## ⚙️ Properties
 
