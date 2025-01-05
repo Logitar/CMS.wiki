@@ -63,6 +63,6 @@
 | Status | Method | URL                                                  | Description                             |
 | ------ | ------ | ---------------------------------------------------- | --------------------------------------- |
 | 0%     | DELETE | /api/contents/types/{contentTypeId}/fields/{fieldId} | Deletes a field definition.             |
-| 0%     | PATCH  | /api/contents/types/{contentTypeId}/fields/{fieldId} | Updates a field definition.             |
+| 50%     | PATCH  | /api/contents/types/{contentTypeId}/fields/{fieldId} | Updates a field definition.             |
 | 50%    | POST   | /api/contents/types/{contentTypeId}/fields           | Creates a new field definition.         |
 | 50%    | PUT    | /api/contents/types/{contentTypeId}/fields/{fieldId} | Creates or replaces a field definition. |
