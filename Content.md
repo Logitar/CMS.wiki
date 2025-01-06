@@ -2,11 +2,11 @@
 
 ## ⚙️ Properties
 
-| Name        | Type                           | Cardinality | Description                                     |
-| ----------- | ------------------------------ | ----------- | ----------------------------------------------- |
-| ContentType | ContentType                    | 1..1        | The **ContentType** associated to this content. |
-| Invariant   | ContentLocale                  | 1..1        | The invariant content data.                     |
-| Locales     | Map<LanguageId, ContentLocale> | 0..\*       | The translated content data.                    |
+| Name        | Type                         | Cardinality | Description                                     |
+| ----------- | ---------------------------- | ----------- | ----------------------------------------------- |
+| ContentType | ContentType                  | 1..1        | The **ContentType** associated to this content. |
+| Invariant   | ContentLocale                | 1..1        | The invariant content data.                     |
+| Locales     | Map<Language, ContentLocale> | 0..\*       | The translated content data.                    |
 
 ### ContentLocale
 
