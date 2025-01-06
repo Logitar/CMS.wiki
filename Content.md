@@ -10,11 +10,12 @@
 
 ### ContentLocale
 
-| Name        | Type   | Cardinality | Description                                                                            |
-| ----------- | ------ | ----------- | -------------------------------------------------------------------------------------- |
-| UniqueName  | String | 1..1        | 🗝️ The unique name of the content locale, unique within the content type and language. |
-| DisplayName | String | 0..1        | The display name of the content locale.                                                |
-| Description | String | 0..1        | A textual description of the content locale.                                           |
+| Name        | Type              | Cardinality | Description                                                                            |
+| ----------- | ----------------- | ----------- | -------------------------------------------------------------------------------------- |
+| UniqueName  | String            | 1..1        | 🗝️ The unique name of the content locale, unique within the content type and language. |
+| DisplayName | String            | 0..1        | The display name of the content locale.                                                |
+| Description | String            | 0..1        | A textual description of the content locale.                                           |
+| FieldValues | Map<Guid, String> | 0..\*       | The field values of the content locale.                                                |
 
 ## ❔ Questions
 
