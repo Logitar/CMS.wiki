@@ -2,19 +2,19 @@
 
 ## ⚙️ Properties
 
-| Name        | Type    | Cardinality | Description                                                                                                   |
-| ----------- | ------- | ----------- | ------------------------------------------------------------------------------------------------------------- |
-| Id          | Guid    | 1..1        | 🗝️ The unique identifier of the field. Should be used as the `id` HTML attribute.                             |
-| FieldTypeId | Guid    | 1..1        | The identifier of the **FieldType** associated to this field.                                                 |
-| Order       | Int32   | 1..1        | 🗝️ The order of the field within the content type.                                                            |
-| IsInvariant | Boolean | 1..1        | A value indicating whether or not fields values can be translated.                                            |
-| IsRequired  | Boolean | 1..1        | A value indicating whether or not a field value is required.                                                  |
-| IsIndexed   | Boolean | 1..1        | A value indicating whether or not field values are indexed (field value index table).                         |
-| IsUnique    | Boolean | 1..1        | A value indicating whether or not field values are unique within the content type (unique value index table). |
-| UniqueName  | String  | 1..1        | 🗝️ The unique name of the field definition. Should be used as the `name` HTML attribute.                      |
-| DisplayName | String  | 0..1        | The display name of the field definition. Should be used as the field `<label>`.                              |
-| Description | String  | 0..1        | A textual description of the content type. Should be used as an HTML `tooltip`.                               |
-| Placeholder | String  | 0..1        | A short string describing the field to users. Should be used as the `placeholder` HTML attribute.             |
+| Name        | Type      | Cardinality | Description                                                                                                   |
+| ----------- | --------- | ----------- | ------------------------------------------------------------------------------------------------------------- |
+| Id          | Guid      | 1..1        | 🗝️ The unique identifier of the field. Should be used as the `id` HTML attribute.                             |
+| FieldType   | FieldType | 1..1        | The **FieldType** associated to this field.                                                                   |
+| Order       | Int32     | 1..1        | 🗝️ The order of the field within the content type.                                                            |
+| IsInvariant | Boolean   | 1..1        | A value indicating whether or not fields values can be translated.                                            |
+| IsRequired  | Boolean   | 1..1        | A value indicating whether or not a field value is required.                                                  |
+| IsIndexed   | Boolean   | 1..1        | A value indicating whether or not field values are indexed (field value index table).                         |
+| IsUnique    | Boolean   | 1..1        | A value indicating whether or not field values are unique within the content type (unique value index table). |
+| UniqueName  | String    | 1..1        | 🗝️ The unique name of the field definition. Should be used as the `name` HTML attribute.                      |
+| DisplayName | String    | 0..1        | The display name of the field definition. Should be used as the field `<label>`.                              |
+| Description | String    | 0..1        | A textual description of the content type. Should be used as an HTML `tooltip`.                               |
+| Placeholder | String    | 0..1        | A short string describing the field to users. Should be used as the `placeholder` HTML attribute.             |
 
 ## ❔ Questions
 
@@ -63,6 +63,6 @@
 | Status | Method | URL                                                  | Description                             |
 | ------ | ------ | ---------------------------------------------------- | --------------------------------------- |
 | 0%     | DELETE | /api/contents/types/{contentTypeId}/fields/{fieldId} | Deletes a field definition.             |
-| 50%     | PATCH  | /api/contents/types/{contentTypeId}/fields/{fieldId} | Updates a field definition.             |
+| 50%    | PATCH  | /api/contents/types/{contentTypeId}/fields/{fieldId} | Updates a field definition.             |
 | 50%    | POST   | /api/contents/types/{contentTypeId}/fields           | Creates a new field definition.         |
 | 50%    | PUT    | /api/contents/types/{contentTypeId}/fields/{fieldId} | Creates or replaces a field definition. |
