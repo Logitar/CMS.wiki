@@ -29,6 +29,13 @@ N/A
 | MinimumValue | Double | 0..1        | The minimum numeric value allowed. |
 | Step         | Double | 0..1        | The field input step.              |
 
+### RelatedContent
+
+| Name          | Type          | Cardinality | Description                                                          |
+| ------------- | ------------- | ----------- | -------------------------------------------------------------------- |
+| ContentTypeId | ContentTypeId | 1..1        | The identifier of the allowed content type.                          |
+| IsMultiple    | Boolean       | 1..1        | A value indicating whether or not multiple contents can be selected. |
+
 ### RichText
 
 | Name          | Type        | Cardinality | Description                         |
@@ -39,6 +46,13 @@ N/A
 
 ContentType := { "text/plain" }
 
+### Select
+
+| Name       | Type         | Cardinality | Description                                                         |
+| ---------- | ------------ | ----------- | ------------------------------------------------------------------- |
+| IsMultiple | Boolean      | 1..1        | A value indicating whether or not multiple options can be selected. |
+| Options    | SelectOption | 0..\*       | The available options.                                              |
+
 ### String
 
 | Name          | Type   | Cardinality | Description                                       |
@@ -46,6 +60,10 @@ ContentType := { "text/plain" }
 | MaximumLength | Int32  | 0..1        | The maximum length of field values.               |
 | MinimumLength | Int32  | 0..1        | The minimum length of field values.               |
 | Pattern       | String | 0..1        | A regular expression field values must adhere to. |
+
+### Tags
+
+N/A
 
 ## ❔ Questions
 
@@ -58,9 +76,9 @@ ContentType := { "text/plain" }
 | Status | Method | URL                                        | Description                        |
 | ------ | ------ | ------------------------------------------ | ---------------------------------- |
 | 0%     | DELETE | /api/fields/types/{id}                     | Deletes a field type.              |
-| 50%    | GET    | /api/fields/types                          | Searches field types.              |
-| 50%    | GET    | /api/fields/types/unique-name:{uniqueName} | Reads a field type by unique name. |
-| 50%    | GET    | /api/fields/types/{id}                     | Reads a field type by ID.          |
-| 50%    | PATCH  | /api/fields/types/{id}                     | Updates a field type.              |
-| 50%    | POST   | /api/fields/types/                         | Creates a new field type.          |
-| 50%    | PUT    | /api/fields/types/{id}                     | Creates or replaces a field type.  |
+| 75%    | GET    | /api/fields/types                          | Searches field types.              |
+| 75%    | GET    | /api/fields/types/unique-name:{uniqueName} | Reads a field type by unique name. |
+| 75%    | GET    | /api/fields/types/{id}                     | Reads a field type by ID.          |
+| 75%    | PATCH  | /api/fields/types/{id}                     | Updates a field type.              |
+| 75%    | POST   | /api/fields/types/                         | Creates a new field type.          |
+| 75%    | PUT    | /api/fields/types/{id}                     | Creates or replaces a field type.  |
