@@ -30,11 +30,11 @@ If we can define languages, we can delete them or change their _CultureInfo_, wh
 | Status | Method | URL                            | Description                      |
 | ------ | ------ | ------------------------------ | -------------------------------- |
 | 0%     | DELETE | /api/languages/{id}            | Deletes a language.              |
-| 75%     | GET    | /api/languages                 | Searches languages.              |
-| 75%     | GET    | /api/languages/default         | Reads the default language.      |
-| 75%     | GET    | /api/languages/locale:{locale} | Reads a language by locale code. |
-| 75%     | GET    | /api/languages/{id}            | Reads a language by ID.          |
-| 75%     | PATCH  | /api/languages/{id}            | Updates a language.              |
-| 75%     | PATCH  | /api/languages/{id}/default    | Sets the default language.       |
-| 75%     | POST   | /api/languages                 | Creates a new language.          |
-| 75%     | PUT    | /api/languages/{id}            | Creates or replaces a language.  |
+| ✅     | GET    | /api/languages                 | Searches languages.              |
+| ✅     | GET    | /api/languages/default         | Reads the default language.      |
+| ✅     | GET    | /api/languages/locale:{locale} | Reads a language by locale code. |
+| ✅     | GET    | /api/languages/{id}            | Reads a language by ID.          |
+| ✅     | PATCH  | /api/languages/{id}            | Updates a language.              |
+| ✅     | PATCH  | /api/languages/{id}/default    | Sets the default language.       |
+| ✅     | POST   | /api/languages                 | Creates a new language.          |
+| ✅     | PUT    | /api/languages/{id}            | Creates or replaces a language.  |
