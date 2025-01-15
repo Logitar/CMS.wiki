@@ -24,9 +24,9 @@
 | Status | Method | URL                                          | Description                          |
 | ------ | ------ | -------------------------------------------- | ------------------------------------ |
 | 0%     | DELETE | /api/contents/types/{id}                     | Deletes a content type.              |
-| 50%    | GET    | /api/contents/types                          | Searches content types.              |
-| 50%    | GET    | /api/contents/types/unique-name:{uniqueName} | Reads a content type by unique name. |
-| 50%    | GET    | /api/contents/types/{id}                     | Reads a content type by ID.          |
-| 50%    | PATCH  | /api/contents/types/{id}                     | Updates a content type.              |
-| 50%    | POST   | /api/contents/types/                         | Creates a new content type.          |
-| 50%    | PUT    | /api/contents/types/{id}                     | Creates or replaces a content type.  |
+| 75%    | GET    | /api/contents/types                          | Searches content types.              |
+| 75%    | GET    | /api/contents/types/unique-name:{uniqueName} | Reads a content type by unique name. |
+| 75%    | GET    | /api/contents/types/{id}                     | Reads a content type by ID.          |
+| 75%    | PATCH  | /api/contents/types/{id}                     | Updates a content type.              |
+| 75%    | POST   | /api/contents/types/                         | Creates a new content type.          |
+| 75%    | PUT    | /api/contents/types/{id}                     | Creates or replaces a content type.  |
