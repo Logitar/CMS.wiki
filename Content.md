@@ -39,8 +39,8 @@ Yes, see table below.
 | 75%    | GET    | /api/contents                                                                      | Searches contents.             |
 | 75%    | GET    | /api/contents/{contentId}                                                          | Reads contents by ID.          |
 | 75%    | GET    | /api/contents/types/{contentTypeId}/unique-name:{uniqueName}?language={languageId} | Reads contents by unique name. |
-| 72%    | PATCH  | /api/contents/{contentId}?language={languageId}                                    | Updates contents.              |
-| 72%    | POST   | /api/contents?language={languageId}                                                | Creates new contents.          |
-| 72%    | PUT    | /api/contents/{contentId}?language={languageId}                                    | Creates or replaces contents.  |
+| 73%    | PATCH  | /api/contents/{contentId}?language={languageId}                                    | Updates contents.              |
+| 73%    | POST   | /api/contents?language={languageId}                                                | Creates new contents.          |
+| 73%    | PUT    | /api/contents/{contentId}?language={languageId}                                    | Creates or replaces contents.  |
 
 🚧 Add publication endpoints (publish, unpublish, read/search published contents).
