@@ -27,25 +27,20 @@
 
 ❓
 
-### 🚧 Should we provide a query to read contents from its unique name?
+### ✅ Should we provide a query to read contents from its unique name?
 
-⚠️ It would require multiple parameters: the unique name, the language ID, and the content type ID, such as:
-
-```
-GET /api/contents/types/{contentTypeId}/contents/unique-name:{uniqueName}?language={languageId}
-```
-
-❓
+Yes, see table below.
 
 ## 🌐 Endpoints
 
-| Status | Method | URL                                             | Description                   |
-| ------ | ------ | ----------------------------------------------- | ----------------------------- |
-| 0%     | DELETE | /api/contents/{contentId}?language={languageId} | Deletes contents.             |
-| 75%    | GET    | /api/contents                                   | Searches contents.            |
-| 50%    | GET    | /api/contents/{contentId}                       | Reads contents by ID.         |
-| 67%    | PATCH  | /api/contents/{contentId}?language={languageId} | Updates contents.             |
-| 67%    | POST   | /api/contents?language={languageId}             | Creates new contents.         |
-| 67%    | PUT    | /api/contents/{contentId}?language={languageId} | Creates or replaces contents. |
+| Status | Method | URL                                                                                | Description                    |
+| ------ | ------ | ---------------------------------------------------------------------------------- | ------------------------------ |
+| 0%     | DELETE | /api/contents/{contentId}?language={languageId}                                    | Deletes contents.              |
+| 75%    | GET    | /api/contents                                                                      | Searches contents.             |
+| 75%    | GET    | /api/contents/{contentId}                                                          | Reads contents by ID.          |
+| 75%    | GET    | /api/contents/types/{contentTypeId}/unique-name:{uniqueName}?language={languageId} | Reads contents by unique name. |
+| 67%    | PATCH  | /api/contents/{contentId}?language={languageId}                                    | Updates contents.              |
+| 67%    | POST   | /api/contents?language={languageId}                                                | Creates new contents.          |
+| 67%    | PUT    | /api/contents/{contentId}?language={languageId}                                    | Creates or replaces contents.  |
 
 🚧 Add publication endpoints (publish, unpublish, read/search published contents).
