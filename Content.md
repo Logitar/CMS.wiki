@@ -44,8 +44,8 @@ GET /api/contents/types/{contentTypeId}/contents/unique-name:{uniqueName}?langua
 | 0%     | DELETE | /api/contents/{contentId}?language={languageId} | Deletes contents.             |
 | 50%    | GET    | /api/contents                                   | Searches contents.            |
 | 50%    | GET    | /api/contents/{contentId}                       | Reads contents by ID.         |
-| 50%    | PATCH  | /api/contents/{contentId}?language={languageId} | Updates contents.             |
-| 50%    | POST   | /api/contents?language={languageId}             | Creates new contents.         |
-| 50%    | PUT    | /api/contents/{contentId}?language={languageId} | Creates or replaces contents. |
+| 67%    | PATCH  | /api/contents/{contentId}?language={languageId} | Updates contents.             |
+| 67%    | POST   | /api/contents?language={languageId}             | Creates new contents.         |
+| 67%    | PUT    | /api/contents/{contentId}?language={languageId} | Creates or replaces contents. |
 
 🚧 Add publication endpoints (publish, unpublish, read/search published contents).
