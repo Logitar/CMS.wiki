@@ -37,11 +37,11 @@ Yes, see table below.
 | ------ | ------ | ---------------------------------------------------------------------------------- | --------------------------------------------- |
 | 0%     | DELETE | /api/contents/{contentId}?language={languageId}                                    | Deletes contents.                             |
 | 75%    | GET    | /api/contents                                                                      | Searches contents.                            |
-| 75%    | GET    | /api/contents/{contentId}                                                          | Reads contents by ID.                         |
 | 75%    | GET    | /api/contents/types/{contentTypeId}/unique-name:{uniqueName}?language={languageId} | Reads contents by unique name.                |
+| 75%    | GET    | /api/contents/{contentId}                                                          | Reads contents by ID.                         |
+| 75%    | PATCH  | /api/contents/{contentId}/publish/all                                              | Publishes contents (invariant & all locales). |
+| 75%    | PATCH  | /api/contents/{contentId}/publish?language={languageId}                            | Publishes contents.                           |
 | 75%    | PATCH  | /api/contents/{contentId}?language={languageId}                                    | Updates contents.                             |
-| 50%    | PATCH  | /api/contents/{contentId}/publish/all                                              | Publishes contents (invariant & all locales). |
-| 50%    | PATCH  | /api/contents/{contentId}/publish?language={languageId}                            | Publishes contents.                           |
 | 75%    | POST   | /api/contents?language={languageId}                                                | Creates new contents.                         |
 | 75%    | PUT    | /api/contents/{contentId}?language={languageId}                                    | Creates or replaces contents.                 |
 
