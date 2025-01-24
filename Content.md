@@ -41,8 +41,10 @@ Yes, see table below.
 | 75%    | GET    | /api/contents/{contentId}                                                          | Reads contents by ID.                         |
 | 75%    | PATCH  | /api/contents/{contentId}/publish/all                                              | Publishes contents (invariant & all locales). |
 | 75%    | PATCH  | /api/contents/{contentId}/publish?language={languageId}                            | Publishes contents.                           |
+| 75%    | PATCH  | /api/contents/{contentId}/unpublish/all                                            | Publishes contents (invariant & all locales). |
+| 75%    | PATCH  | /api/contents/{contentId}/unpublish?language={languageId}                          | Publishes contents.                           |
 | 75%    | PATCH  | /api/contents/{contentId}?language={languageId}                                    | Updates contents.                             |
 | 75%    | POST   | /api/contents?language={languageId}                                                | Creates new contents.                         |
 | 75%    | PUT    | /api/contents/{contentId}?language={languageId}                                    | Creates or replaces contents.                 |
 
-🚧 Add publication endpoints (unpublish, read/search published contents).
+🚧 Add publication endpoints (read/search published contents).
